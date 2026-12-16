@@ -1,0 +1,14 @@
+# Build results
+bin/
+obj/
+
+# Assignment docs (not source)
+*.pdf
+
+# macOS
+.DS_Store
+
+# IDE
+.vs/
+.vscode/
+*.user
