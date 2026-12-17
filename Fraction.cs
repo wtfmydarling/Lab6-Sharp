@@ -144,7 +144,7 @@ public class Fraction : IFraction, ICloneable, IEquatable<Fraction>
     /// <returns><c>true</c>, если дроби равны или обе равны <c>null</c>.</returns>
     public static bool operator ==(Fraction? left, Fraction? right)
     {
-        return object.Equals(left, right);
+        return Equals(left, right);
     }
 
     /// <summary>
@@ -155,7 +155,7 @@ public class Fraction : IFraction, ICloneable, IEquatable<Fraction>
     /// <returns><c>true</c>, если дроби не равны.</returns>
     public static bool operator !=(Fraction? left, Fraction? right)
     {
-        return !object.Equals(left, right);
+        return !Equals(left, right);
     }
 
     /// <summary>

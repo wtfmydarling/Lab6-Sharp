@@ -165,16 +165,18 @@ public sealed class Lab6 : ILab
 
     /// <summary>
     /// Задание 4.2: передаёт нескольких котов и произвольный класс
-    /// в метод <see cref="MeowHelper.MeowAll(IEnumerable{IMeowing})"/>.
+    /// <see cref="Student"/> в метод <see cref="MeowHelper.MeowAll(IEnumerable{IMeowing})"/>.
     /// </summary>
-    [MenuTitle("Task 4.2: meow all (cats and dog)")]
+    [MenuTitle("Task 4.2: meow all (cats and students)")]
     public void Task4MeowAll()
     {
         IMeowing[] meowers =
         [
             new Cat("Мурзик"),
             new Cat("Васька"),
-            new Dog("Рекс")
+            new Student("Андрей"),
+            new Student("Иван"),
+            new Student("Пётр")
         ];
 
         Console.WriteLine($"Meowing objects: {meowers.Length}");
