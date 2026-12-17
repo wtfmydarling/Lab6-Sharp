@@ -54,7 +54,10 @@ public static class Calculator
     /// <exception cref="ArgumentNullException">Делегат равен <c>null</c>.</exception>
     public static int Calculate(int a, int b, MathOperation op)
     {
-        ArgumentNullException.ThrowIfNull(op);
+        if (op is null)
+        {
+            throw new ArgumentNullException(nameof(op));
+        }
 
         return op(a, b);
     }

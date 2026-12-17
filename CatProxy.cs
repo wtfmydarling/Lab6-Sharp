@@ -20,7 +20,10 @@ public sealed class CatProxy : IMeowing
     /// <exception cref="ArgumentNullException">Объект равен <c>null</c>.</exception>
     public CatProxy(IMeowing inner)
     {
-        ArgumentNullException.ThrowIfNull(inner);
+        if (inner is null)
+        {
+            throw new ArgumentNullException(nameof(inner));
+        }
 
         _inner = inner;
     }

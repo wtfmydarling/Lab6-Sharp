@@ -76,7 +76,10 @@ public static class CollectionExtensions
     /// <exception cref="OverflowException">Сумма не помещается в тип <c>int</c>.</exception>
     public static int SumEven(this List<int> numbers)
     {
-        ArgumentNullException.ThrowIfNull(numbers);
+        if (numbers is null)
+        {
+            throw new ArgumentNullException(nameof(numbers));
+        }
 
         long sum = 0;
         foreach (int number in numbers)
@@ -87,6 +90,8 @@ public static class CollectionExtensions
             }
         }
 
+        // Сумма накапливается в long; checked-приведение выбрасывает OverflowException,
+        // если итог не помещается в int, вместо молчаливого переполнения.
         return checked((int)sum);
     }
 }

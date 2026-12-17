@@ -10,7 +10,7 @@ public sealed class MenuTUI
     /// Определяет, повторяется ли меню после выполнения действия.
     /// Если <c>true</c>, пользователю предлагается продолжить работу.
     /// </summary>
-    public bool Infinite = true;
+    public bool Infinite { get; set; } = true;
 
     /// <summary>
     /// Создаёт меню из набора действий.

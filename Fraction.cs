@@ -167,8 +167,15 @@ public class Fraction : IFraction, ICloneable, IEquatable<Fraction>
     /// <exception cref="ArgumentNullException">Одна из дробей равна <c>null</c>.</exception>
     public static Fraction operator +(Fraction left, Fraction right)
     {
-        ArgumentNullException.ThrowIfNull(left);
-        ArgumentNullException.ThrowIfNull(right);
+        if (left is null)
+        {
+            throw new ArgumentNullException(nameof(left));
+        }
+
+        if (right is null)
+        {
+            throw new ArgumentNullException(nameof(right));
+        }
 
         checked
         {
@@ -189,8 +196,15 @@ public class Fraction : IFraction, ICloneable, IEquatable<Fraction>
     /// <exception cref="ArgumentNullException">Одна из дробей равна <c>null</c>.</exception>
     public static Fraction operator -(Fraction left, Fraction right)
     {
-        ArgumentNullException.ThrowIfNull(left);
-        ArgumentNullException.ThrowIfNull(right);
+        if (left is null)
+        {
+            throw new ArgumentNullException(nameof(left));
+        }
+
+        if (right is null)
+        {
+            throw new ArgumentNullException(nameof(right));
+        }
 
         checked
         {
@@ -211,8 +225,15 @@ public class Fraction : IFraction, ICloneable, IEquatable<Fraction>
     /// <exception cref="ArgumentNullException">Одна из дробей равна <c>null</c>.</exception>
     public static Fraction operator *(Fraction left, Fraction right)
     {
-        ArgumentNullException.ThrowIfNull(left);
-        ArgumentNullException.ThrowIfNull(right);
+        if (left is null)
+        {
+            throw new ArgumentNullException(nameof(left));
+        }
+
+        if (right is null)
+        {
+            throw new ArgumentNullException(nameof(right));
+        }
 
         checked
         {
@@ -233,8 +254,15 @@ public class Fraction : IFraction, ICloneable, IEquatable<Fraction>
     /// <exception cref="DivideByZeroException">Числитель делителя равен нулю.</exception>
     public static Fraction operator /(Fraction left, Fraction right)
     {
-        ArgumentNullException.ThrowIfNull(left);
-        ArgumentNullException.ThrowIfNull(right);
+        if (left is null)
+        {
+            throw new ArgumentNullException(nameof(left));
+        }
+
+        if (right is null)
+        {
+            throw new ArgumentNullException(nameof(right));
+        }
 
         if (right._numerator == 0)
         {
