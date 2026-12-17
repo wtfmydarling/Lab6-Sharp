@@ -22,7 +22,7 @@ public static class MeowHelper
     /// <exception cref="ArgumentOutOfRangeException">Количество повторений меньше единицы.</exception>
     public static void MeowAll(IEnumerable<IMeowing> meowers, int times)
     {
-        if (meowers is null)
+        if (meowers == null)
         {
             throw new ArgumentNullException(nameof(meowers));
         }

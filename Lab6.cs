@@ -59,7 +59,7 @@ public sealed class Lab6 : ILab
         int b = ReadInt("Enter second number: ");
 
         MathOperation? operation = null;
-        while (operation is null)
+        while (operation == null)
         {
             int choice = ReadInt("Operation (1 - add, 2 - subtract, 3 - multiply): ");
             operation = choice switch
@@ -70,7 +70,7 @@ public sealed class Lab6 : ILab
                 _ => null
             };
 
-            if (operation is null)
+            if (operation == null)
             {
                 Console.WriteLine("There is no operation with this number!");
             }

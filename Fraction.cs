@@ -112,7 +112,7 @@ public class Fraction : IFraction, ICloneable, IEquatable<Fraction>
     /// <returns><c>true</c>, если числители и знаменатели совпадают.</returns>
     public bool Equals(Fraction? other)
     {
-        return other is not null
+        return other != null
             && _numerator == other._numerator
             && _denominator == other._denominator;
     }
@@ -167,12 +167,12 @@ public class Fraction : IFraction, ICloneable, IEquatable<Fraction>
     /// <exception cref="ArgumentNullException">Одна из дробей равна <c>null</c>.</exception>
     public static Fraction operator +(Fraction left, Fraction right)
     {
-        if (left is null)
+        if (left == null)
         {
             throw new ArgumentNullException(nameof(left));
         }
 
-        if (right is null)
+        if (right == null)
         {
             throw new ArgumentNullException(nameof(right));
         }
@@ -196,12 +196,12 @@ public class Fraction : IFraction, ICloneable, IEquatable<Fraction>
     /// <exception cref="ArgumentNullException">Одна из дробей равна <c>null</c>.</exception>
     public static Fraction operator -(Fraction left, Fraction right)
     {
-        if (left is null)
+        if (left == null)
         {
             throw new ArgumentNullException(nameof(left));
         }
 
-        if (right is null)
+        if (right == null)
         {
             throw new ArgumentNullException(nameof(right));
         }
@@ -225,12 +225,12 @@ public class Fraction : IFraction, ICloneable, IEquatable<Fraction>
     /// <exception cref="ArgumentNullException">Одна из дробей равна <c>null</c>.</exception>
     public static Fraction operator *(Fraction left, Fraction right)
     {
-        if (left is null)
+        if (left == null)
         {
             throw new ArgumentNullException(nameof(left));
         }
 
-        if (right is null)
+        if (right == null)
         {
             throw new ArgumentNullException(nameof(right));
         }
@@ -254,12 +254,12 @@ public class Fraction : IFraction, ICloneable, IEquatable<Fraction>
     /// <exception cref="DivideByZeroException">Числитель делителя равен нулю.</exception>
     public static Fraction operator /(Fraction left, Fraction right)
     {
-        if (left is null)
+        if (left == null)
         {
             throw new ArgumentNullException(nameof(left));
         }
 
-        if (right is null)
+        if (right == null)
         {
             throw new ArgumentNullException(nameof(right));
         }

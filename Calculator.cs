@@ -54,7 +54,7 @@ public static class Calculator
     /// <exception cref="ArgumentNullException">Делегат равен <c>null</c>.</exception>
     public static int Calculate(int a, int b, MathOperation op)
     {
-        if (op is null)
+        if (op == null)
         {
             throw new ArgumentNullException(nameof(op));
         }

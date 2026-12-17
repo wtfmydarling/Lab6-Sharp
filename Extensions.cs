@@ -13,7 +13,7 @@ public static class StringExtensions
     /// <exception cref="ArgumentNullException">Строка равна <c>null</c>.</exception>
     public static bool IsPalindrome(this string text)
     {
-        if (text is null)
+        if (text == null)
         {
             throw new ArgumentNullException(nameof(text));
         }
@@ -76,7 +76,7 @@ public static class CollectionExtensions
     /// <exception cref="OverflowException">Сумма не помещается в тип <c>int</c>.</exception>
     public static int SumEven(this List<int> numbers)
     {
-        if (numbers is null)
+        if (numbers == null)
         {
             throw new ArgumentNullException(nameof(numbers));
         }
