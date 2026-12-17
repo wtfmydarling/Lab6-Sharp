@@ -18,18 +18,13 @@ public static class StringExtensions
             throw new ArgumentNullException(nameof(text));
         }
 
-        int left = 0;
-        int right = text.Length - 1;
-
-        while (left < right)
+        int lastChar = text.Length - 1;
+        for (int i = 0; i < text.Length / 2; i++)
         {
-            if (ToLower(text[left]) != ToLower(text[right]))
+            if (ToLower(text[i]) != ToLower(text[lastChar - i]))
             {
                 return false;
             }
-
-            left++;
-            right--;
         }
 
         return true;

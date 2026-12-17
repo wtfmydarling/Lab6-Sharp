@@ -93,8 +93,8 @@ public sealed class Lab6 : ILab
         string text = Console.ReadLine() ?? string.Empty;
 
         Console.WriteLine(text.IsPalindrome()
-            ? "The string is a palindrome."
-            : "The string is not a palindrome.");
+            ? "The string IS a palindrome."
+            : "The string is NOT a palindrome.");
     }
 
     /// <summary>
@@ -170,6 +170,7 @@ public sealed class Lab6 : ILab
     [MenuTitle("Task 4.2: meow all (cats and students)")]
     public void Task4MeowAll()
     {
+        // Клуб анонимных... типов
         IMeowing[] meowers =
         [
             new Cat("Мурзик"),
