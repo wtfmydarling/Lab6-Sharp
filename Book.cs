@@ -53,7 +53,7 @@ public sealed class Book
     /// <summary>
     /// Возвращает текстовое представление книги.
     /// </summary>
-    /// <returns>Строка вида «Название — Автор, Год».</returns>
+    /// <returns>Строка вида "Название — Автор, Год".</returns>
     public override string ToString()
     {
         return $"{Title} — {Author}, {Year}";

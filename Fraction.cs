@@ -81,7 +81,7 @@ public class Fraction : IFraction, ICloneable, IEquatable<Fraction>
     /// <summary>
     /// Возвращает строковое представление дроби.
     /// </summary>
-    /// <returns>Строка вида «числитель/знаменатель».</returns>
+    /// <returns>Строка вида "числитель/знаменатель".</returns>
     public override string ToString()
     {
         return $"{_numerator}/{_denominator}";

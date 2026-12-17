@@ -36,14 +36,14 @@ public sealed class Student : IMeowing
     /// <summary>
     /// Возвращает текстовое представление студента.
     /// </summary>
-    /// <returns>Строка вида «студент: Имя».</returns>
+    /// <returns>Строка вида "студент: Имя".</returns>
     public override string ToString()
     {
         return $"студент: {Name}";
     }
 
     /// <summary>
-    /// Издаёт «мяуканье» — по очереди выводит жалобы студента.
+    /// Издаёт "мяуканье" — по очереди выводит жалобы студента.
     /// </summary>
     public void meow()
     {

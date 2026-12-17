@@ -26,14 +26,14 @@ public class Cat : IMeowing
     /// <summary>
     /// Возвращает текстовое представление кота.
     /// </summary>
-    /// <returns>Строка вида «кот: Имя».</returns>
+    /// <returns>Строка вида "кот: Имя".</returns>
     public override string ToString()
     {
         return $"кот: {Name}";
     }
 
     /// <summary>
-    /// Мяукает один раз. На экран выводится «Имя: мяу!».
+    /// Мяукает один раз. На экран выводится "Имя: мяу!".
     /// </summary>
     public void meow()
     {
@@ -41,7 +41,7 @@ public class Cat : IMeowing
     }
 
     /// <summary>
-    /// Мяукает заданное количество раз. На экран выводится «Имя: мяу-мяу-…-мяу!».
+    /// Мяукает заданное количество раз. На экран выводится "Имя: мяу-мяу-…-мяу!".
     /// </summary>
     /// <param name="times">Количество мяуканий; должно быть больше нуля.</param>
     /// <exception cref="ArgumentOutOfRangeException">Количество мяуканий меньше единицы.</exception>
